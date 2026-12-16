@@ -6,7 +6,14 @@
 <atom:link href="https://avataru.github.io/rss_feeds/creative-board-gaming.xml" rel="self" type="application/rss+xml"/>
 <description>New events from cbgshop.ro</description>
 <language>ro</language>
-<lastBuildDate>Tue, 15 Dec 2026 07:00:00 GMT</lastBuildDate>
+<lastBuildDate>Wed, 16 Dec 2026 04:00:00 GMT</lastBuildDate>
+<item>
+<title>Seara de Whist (2026-12-29)</title>
+<link>https://www.cbgshop.ro/events/general/66b8de1f43bf64ffb0a48dde</link>
+<guid isPermaLink="false">cbg:2026-12-29:seara-de-whist</guid>
+<pubDate>Wed, 16 Dec 2026 04:00:00 GMT</pubDate>
+<description><![CDATA[<p><img src="https://storage.googleapis.com/geo_bucket_1/uploads/events/66b8de1f43bf64ffb0a48dde/a5236959-dd0a-4705-b0c0-6d1876c0af9f-2025.03.11 Seara de Whist.jpg" width="320"/></p><p>2026-12-29<br/>Fabrica (zona Parcul Carol)<br/>La Fabrica (aproape de intrarea principală din Parcul Carol). Eveniment de Socializare, începătorii sunt bine veniți.</p>]]></description>
+</item>
 <item>
 <title>Concurs de Whist (2026-12-28)</title>
 <link>https://www.cbgshop.ro/events/whist/676e6070bccf9b22eff69907</link>
@@ -356,13 +363,6 @@
 <guid isPermaLink="false">cbg:2026-12-22:puzzle-speed-challenge</guid>
 <pubDate>Wed, 18 Nov 2026 04:00:00 GMT</pubDate>
 <description><![CDATA[<p><img src="https://storage.googleapis.com/geo_bucket_1/uploads/events/687b61b85f7ea8e1b7a722ea/4e768bc5-6752-47e2-b59c-14cf164ba6b1-_R1A6098.jpg" width="320"/></p><p>2026-12-22<br/>Paparazzi (zona Timpuri Noi)<br/>La Paparazzi (5 min. de metrou Timpuri Noi). Se va desfășura pe echipe, poți veni cu propria echipă sau îți vom aloca noi una, la fața locului.</p>]]></description>
-</item>
-<item>
-<title>Seara de Whist (2026-12-01)</title>
-<link>https://www.cbgshop.ro/events/general/66b8de1f43bf64ffb0a48dde</link>
-<guid isPermaLink="false">cbg:2026-12-01:seara-de-whist</guid>
-<pubDate>Tue, 10 Nov 2026 16:00:00 GMT</pubDate>
-<description><![CDATA[<p><img src="https://storage.googleapis.com/geo_bucket_1/uploads/events/66b8de1f43bf64ffb0a48dde/a5236959-dd0a-4705-b0c0-6d1876c0af9f-2025.03.11 Seara de Whist.jpg" width="320"/></p><p>2026-12-01<br/>Fabrica (zona Parcul Carol)<br/>La Fabrica (aproape de intrarea principală din Parcul Carol). Eveniment de Socializare, începătorii sunt bine veniți.</p>]]></description>
 </item>
 <item>
 <title>Blood on the Clocktower (Intermed.) (2026-12-04)</title>
