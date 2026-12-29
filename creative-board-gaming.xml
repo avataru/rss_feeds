@@ -6,7 +6,14 @@
 <atom:link href="https://avataru.github.io/rss_feeds/creative-board-gaming.xml" rel="self" type="application/rss+xml"/>
 <description>New events from cbgshop.ro</description>
 <language>ro</language>
-<lastBuildDate>Sat, 26 Dec 2026 17:00:00 GMT</lastBuildDate>
+<lastBuildDate>Tue, 29 Dec 2026 04:00:00 GMT</lastBuildDate>
+<item>
+<title>Concurs de Whist (2027-01-11)</title>
+<link>https://www.cbgshop.ro/events/whist/676e6070bccf9b22eff69907</link>
+<guid isPermaLink="false">cbg:2027-01-11:concurs-de-whist</guid>
+<pubDate>Tue, 29 Dec 2026 04:00:00 GMT</pubDate>
+<description><![CDATA[<p><img src="https://storage.googleapis.com/geo_bucket_1/uploads/events/676e6070bccf9b22eff69907/d144d9c3-44c2-4b1f-aa50-11d7cfb7978d-sven-ciupka-8H3cWNtBpdQ-unsplash.jpg" width="320"/></p><p>2027-01-11<br/>Kali Caffe (zona Unirii - Universitate)<br/>La KALI Caffe (intrarea în Centrul Vechi, la pasajul Latin). Eveniment tip Concurs, se adresează celor care știu regulile jocului Whist.</p>]]></description>
+</item>
 <item>
 <title>SmartPlay Kids@Popești Leordeni (2027-01-10)</title>
 <link>https://www.cbgshop.ro/events/general/6a9d0a31e67647777a26dd7e</link>
@@ -307,13 +314,6 @@
 <guid isPermaLink="false">cbg:2026-12-16:seara-de-rummy</guid>
 <pubDate>Wed, 02 Dec 2026 16:00:00 GMT</pubDate>
 <description><![CDATA[<p><img src="https://storage.googleapis.com/geo_bucket_1/uploads/events/6a29ac5a2a7b586e02884157/3aa4f058-bbf3-4190-bd30-89983cbbe4aa-res_6156cc902e0f5d14f6c5967fe3b1d7b3.png" width="320"/></p><p>2026-12-16<br/>Nice Touch (zona Parcul Carol)<br/>La Nice Touch (aproape de intrarea principală din Parcul Carol). Eveniment de Socializare, începătorii sunt bine veniți.</p>]]></description>
-</item>
-<item>
-<title>Concurs de Whist (2026-12-14)</title>
-<link>https://www.cbgshop.ro/events/whist/676e6070bccf9b22eff69907</link>
-<guid isPermaLink="false">cbg:2026-12-14:concurs-de-whist</guid>
-<pubDate>Tue, 01 Dec 2026 04:00:00 GMT</pubDate>
-<description><![CDATA[<p><img src="https://storage.googleapis.com/geo_bucket_1/uploads/events/676e6070bccf9b22eff69907/d144d9c3-44c2-4b1f-aa50-11d7cfb7978d-sven-ciupka-8H3cWNtBpdQ-unsplash.jpg" width="320"/></p><p>2026-12-14<br/>Kali Caffe (zona Unirii - Universitate)<br/>La KALI Caffe (intrarea în Centrul Vechi, la pasajul Latin). Eveniment tip Concurs, se adresează celor care știu regulile jocului Whist.</p>]]></description>
 </item>
 <item>
 <title>SmartPlay Kids@Popești Leordeni (2026-12-27)</title>
